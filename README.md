@@ -6,6 +6,12 @@
 
 <br/>
 
+<a href="https://portfolio-three-inky-37.vercel.app">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit_Now-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore My Portfolio"/>
+</a>
+
+<br/><br/>
+
 <a href="https://github.com/Vismayas05">
 <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -32,7 +38,7 @@ I'm a Computer Science and Engineering student passionate about developing **pra
 - 💻 Focused on Full Stack Development and AI Engineering
 - 🤖 Exploring RAG, LangChain, LLMs, and Generative AI
 - 🚀 Building real-world applications through hands-on development
-- 📚 Continuously learning through projects, internships, and communities
+- 📚 Continuously learning through projects, internships, and technical communities
 
 ---
 
@@ -102,13 +108,24 @@ A task management application designed to improve daily planning and activity ma
 
 `React` `JavaScript` `CSS`
 
+- Daily task organization
+- Schedule management
+- Activity tracking
+
 [↗ Repository](https://github.com/Vismayas05/Ordo) · [↗ Live Demo](https://ordo-sooty.vercel.app)
 
 ### 04 / Weather Dashboard
 
 **Real-Time Weather Application**
 
+A responsive application that retrieves real-time weather information.
+
 `HTML` `CSS` `JavaScript` `OpenWeatherMap API`
+
+- Real-time weather information
+- City-based weather search
+- Temperature, humidity, and wind data
+- API integration and error handling
 
 [↗ Repository](https://github.com/Vismayas05/Weather-dashboard)
 
@@ -116,7 +133,12 @@ A task management application designed to improve daily planning and activity ma
 
 **Immersive 3D Developer Portfolio**
 
-An interactive portfolio showcasing projects, technical skills, and my development journey.
+An interactive portfolio showcasing my projects, technical skills, and development journey.
+
+- Immersive 3D visual experience
+- Interactive sections and transitions
+- Project and skills showcase
+- Contact integration
 
 [↗ Repository](https://github.com/Vismayas05/Portfolio) · [↗ Live Portfolio](https://portfolio-three-inky-37.vercel.app)
 
@@ -179,6 +201,8 @@ ICT Academy of Kerala — Technopark
 </a>
 
 <br/><br/>
+
+### ✨ Building, learning, and improving — one project at a time.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
 
