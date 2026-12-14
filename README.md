@@ -1,194 +1,185 @@
 <div align="center">
 
-# Hi, I'm Vismaya S 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=VISMAYA%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Development%20%7C%20AI%20Engineering&descAlignY=58&descSize=18&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering+Student;Full+Stack+Developer;Exploring+AI+%26+Generative+AI;Building+Practical+Software+Solutions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=55&lines=Computer+Science+%26+Engineering+Student;Full+Stack+Developer;Exploring+Artificial+Intelligence;Building+Scalable+Digital+Experiences;Turning+Ideas+Into+Software" />
 
-<p>
-  <a href="https://github.com/Vismayas05">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/vismaya-s-493454331">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mayarajsand05@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=Vismayas05&style=flat-square&color=blue" alt="Profile Views" />
+<a href="https://github.com/Vismayas05">
+<img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://linkedin.com/in/vismaya-s-493454331">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:mayarajsand05@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Vismayas05&label=PROFILE%20VIEWS&color=38BDF8&style=flat-square" />
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## `$ whoami`
 
-I'm a Computer Science and Engineering student passionate about building **practical, scalable, and user-focused software applications**.
+I'm a Computer Science and Engineering student passionate about developing **practical, scalable, and user-focused software applications**.
 
-- 🎓 B.Tech Computer Science & Engineering — Travancore Engineering College
-- 💻 Interested in Full Stack Development and AI Engineering
-- 🤖 Exploring RAG, LangChain, LLM applications, and Generative AI
-- 🚀 Building real-world applications through hands-on projects
-- 📚 Continuously learning through internships and technical communities
+- 🎓 B.Tech CSE — Travancore Engineering College
+- 💻 Focused on Full Stack Development and AI Engineering
+- 🤖 Exploring RAG, LangChain, LLMs, and Generative AI
+- 🚀 Building real-world applications through hands-on development
+- 📚 Continuously learning through projects, internships, and communities
 
 ---
 
-## 🛠️ Tech Stack
+## `$ tech_stack`
+
+<div align="center">
 
 ### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+<img src="https://skillicons.dev/icons?i=c,python,java,js,ts" />
 
 ### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
 
-### AI / GenAI
-![RAG](https://img.shields.io/badge/RAG-6C47FF?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+### Backend & Databases
 
-### Databases & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mysql,mongodb" />
+
+### AI & Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## `$ featured_projects`
 
-### 1. StockMate 2.0 — Inventory Management System
+### 01 / StockMate 2.0
 
-A full-stack inventory management application for product, purchase, sales, and stock management.
+**Full-Stack Inventory Management System**
 
-**Tech:** React · Vite · Spring Boot · MySQL · REST API
+A full-stack application for managing products, purchases, sales, and inventory operations.
 
-- Product CRUD operations
-- Purchase and sales management
+`React` `Vite` `Spring Boot` `MySQL` `REST API`
+
+- Product CRUD and inventory management
+- Purchase and sales tracking
 - Automatic stock updates
 - Low-stock and expiry alerts
 - Persistent database integration
 
-[Repository](https://github.com/Vismayas05/stokemate-2.0) · [Live Demo](https://stokemate-2-0.vercel.app)
+[↗ Repository](https://github.com/Vismayas05/stokemate-2.0) · [↗ Live Demo](https://stokemate-2-0.vercel.app)
 
-### 2. AKO — AI Study Companion
+### 02 / AKO
 
-An AI-powered study assistant that transforms learning materials into interactive study resources.
+**AI-Powered Study Companion**
 
-**Tech:** React · TypeScript · Node.js · MongoDB · FastAPI · LangChain
+An intelligent learning assistant that transforms study materials into interactive learning resources.
+
+`React` `TypeScript` `Node.js` `MongoDB` `FastAPI` `LangChain`
 
 - Document-based learning
-- RAG-powered AI chat
+- Retrieval-Augmented Generation
+- AI-powered document chat
 - Automated summaries
-- Flashcard and quiz generation
+- Flashcards and quiz generation
 
-[Repository](https://github.com/mebishp/Ako)
+[↗ Repository](https://github.com/mebishp/Ako)
 
-### 3. Ordo — Smart Task Planner
+### 03 / Ordo
 
-A task planning application designed to help users organize schedules and manage daily activities.
+**Smart Task Planner**
 
-**Tech:** React · JavaScript · CSS
+A task management application designed to improve daily planning and activity management.
 
-[Repository](https://github.com/Vismayas05/Ordo) · [Live Demo](https://ordo-sooty.vercel.app)
+`React` `JavaScript` `CSS`
 
-### 4. Modern Weather Dashboard
+[↗ Repository](https://github.com/Vismayas05/Ordo) · [↗ Live Demo](https://ordo-sooty.vercel.app)
 
-A responsive weather application that retrieves real-time weather information.
+### 04 / Weather Dashboard
 
-**Tech:** HTML · CSS · JavaScript · OpenWeatherMap API
+**Real-Time Weather Application**
 
-[Repository](https://github.com/Vismayas05/Weather-dashboard)
+`HTML` `CSS` `JavaScript` `OpenWeatherMap API`
 
-### 5. Personal Portfolio
+[↗ Repository](https://github.com/Vismayas05/Weather-dashboard)
 
-An immersive 3D portfolio showcasing my projects, technical skills, and development journey.
+### 05 / Personal Portfolio
 
-[Repository](https://github.com/Vismayas05/Portfolio) · [Live Portfolio](https://portfolio-three-inky-37.vercel.app)
+**Immersive 3D Developer Portfolio**
+
+An interactive portfolio showcasing projects, technical skills, and my development journey.
+
+[↗ Repository](https://github.com/Vismayas05/Portfolio) · [↗ Live Portfolio](https://portfolio-three-inky-37.vercel.app)
 
 ---
 
-## 💼 Experience
+## `$ experience`
 
 **MERN Full Stack Development Intern**  
 ICT Academy of Kerala — Technopark
 
 - Completed a one-month internship with an A Grade.
-- Gained practical experience in React, JavaScript, Node.js, and Express.js.
-- Worked with REST APIs, MongoDB, and Mongoose.
+- Worked with React, JavaScript, Node.js, and Express.js.
+- Gained practical experience in REST APIs and MongoDB.
 - Practiced frontend-backend integration and database operations.
 
 ---
 
-## 📊 GitHub Statistics
+## `$ github_analytics`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Vismayas05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vismayas05&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vismayas05&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vismayas05&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="90%" src="https://streak-stats.demolab.com?user=Vismayas05&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Vismayas05&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## `$ current_interests`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Vismayas05/Vismayas05/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+`Full Stack Development` &nbsp; `AI Engineering` &nbsp; `Generative AI`
+
+`RAG & LLM Applications` &nbsp; `Backend Development`
+
+`REST APIs` &nbsp; `Database Systems`
 
 </div>
 
 ---
 
-## 🎯 Areas of Interest
-
-- Full Stack Development
-- AI Engineering
-- Generative AI
-- RAG & LLM Applications
-- Backend Development
-- REST APIs
-- Database Systems
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaborating, and building meaningful projects.
+## `$ connect`
 
 <div align="center">
 
 <a href="https://github.com/Vismayas05">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/vismaya-s-493454331">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:mayarajsand05@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### ✨ Building, learning, and improving — one project at a time.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer"/>
 
 </div>
